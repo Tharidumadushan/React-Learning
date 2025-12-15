@@ -1,16 +1,16 @@
 import './App.css';
 import CCIndex from './components/32 Controlled Components/Index';
-import OrderdList from './components/31 ReactFragment/OrderdList';
-import UnorderdList from './components/31 ReactFragment/UnorderdList';
+import ClassComponentApp from './components/35 Class Componets/ClassIndex';
+import ClassComponentActivityIndex from './components/36 Class Component Activity/Index';
 
-const names = ["Alice","Charie","David","Eve","Frank"]
-const numbers = [1,2,3,4,5]
+// const names = ["Alice","Charie","David","Eve","Frank"]
+// const numbers = [1,2,3,4,5]
 
 function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <CCIndex/>
+        <ClassComponentActivityIndex/>
         
       </header>
     </div>
